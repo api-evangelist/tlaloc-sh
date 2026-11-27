@@ -1,4 +1,4 @@
-# tlaloc-sh
+# Tlaloc
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tlaloc-sh is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tlaloc.sh/
+Tlaloc provides Mexican data validation APIs, offering services such as CURP, RFC, postal code, phone number, and SPEI payment proof validation. The APIs pull from official sources like RENAPO, SEPOMEX, and Banco de México, delivering reliable, secure, and pay‑per‑call access without subscription requirements. Tlaloc aims to simplify integration of Mexico’s official data into applications, supporting both English and Spanish locales.
+
+**Areas:** Company · Data Validation · Mexico · API · Payments · Services
+
+## Tlaloc on APIs.io
+
+Everything profiled for Tlaloc is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tlaloc-sh/](https://apis.io/providers/tlaloc-sh/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Tlaloc CEP API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-cep-api/) — Banxico SPEI payment proofs (CEP).
+- [Tlaloc CFDI API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-cfdi-api/) — SAT CFDI status, query, issue and cancel.
+- [Tlaloc CURP API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-curp-api/) — CURP validation against RENAPO (single + batch).
+- [Tlaloc DOF API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-dof-api/) — Search over the **Diario Oficial de la Federación** — the full corpus, updated daily. Search publications by meaning or keywords, browse the entities they…
+- [Tlaloc Geo API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-geo-api/) — The Geo API from Tlaloc — 4 operation(s) for geo.
+- [Tlaloc Healthz API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-healthz-api/) — The Healthz API from Tlaloc — 1 operation(s) for healthz.
+- [Tlaloc Mexico API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-mexico-api-api/) — The Mexico API API from Tlaloc — 1 operation(s) for mexico api.
+- [Tlaloc Phone Numbers API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-phone-numbers-api/) — IFT PNN phone-number metadata.
+- [Tlaloc Readyz API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-readyz-api/) — The Readyz API from Tlaloc — 1 operation(s) for readyz.
+- [Tlaloc RFC API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-rfc-api/) — RFC validation against SAT.
+- [Tlaloc ZIP Codes API](https://apis.io/apis/tlaloc-sh/tlaloc-sh-zip-codes-api/) — SEPOMEX postal-code lookups.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tlaloc Agentic Access](https://apis.io/agentic-access/tlaloc-sh/tlaloc-sh-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CEPDownloadResponse](https://apis.io/schemas/tlaloc-sh/tlaloc-sh-cepdownload-response/)
+- [CFDIQueryRequest](https://apis.io/schemas/tlaloc-sh/tlaloc-sh-cfdiquery-request/)
+- [CurpBatchSummary](https://apis.io/schemas/tlaloc-sh/tlaloc-sh-curp-batch-summary/)
+- [CURPDataResponse](https://apis.io/schemas/tlaloc-sh/tlaloc-sh-curpdata-response/)
+- [PhoneNumberResponse](https://apis.io/schemas/tlaloc-sh/tlaloc-sh-phone-number-response/)
+- [ZipCodeResponse](https://apis.io/schemas/tlaloc-sh/tlaloc-sh-zip-code-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tlaloc Sh Context](https://apis.io/jsonld/tlaloc-sh/tlaloc-sh-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tlaloc API Rules](https://apis.io/rules/tlaloc-sh/tlaloc-sh-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tlaloc Authentication](https://apis.io/security/tlaloc-sh/tlaloc-sh-authentication/)
+- [Tlaloc Domain Security](https://apis.io/security/tlaloc-sh/tlaloc-sh-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tlaloc.sh/)
+- [API reference](https://api.tlaloc.sh/mx/docs)
+- [Pricing](https://www.tlaloc.sh/en/pricing.html)
+- [Blog](https://www.tlaloc.sh/en/blog/)
+- [Terms of service](https://www.tlaloc.sh/en/legal/terms.html)
+- [Privacy policy](https://www.tlaloc.sh/en/legal/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 41.2** — developing · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 59.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 25.5 |
+
+**Agent readiness 58.0** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 17.0** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tlaloc-sh/](https://apis.io/providers/tlaloc-sh/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tlaloc: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tlaloc-sh/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
